@@ -1,0 +1,1 @@
+Drop your best Textured Tales (2021 BFA Thesis) photos here. Suggested naming: cover.jpg, impending-improvement-01.jpg, education-foundation-01.jpg, fossilized-rock-wall-01.jpg, stalagmite-bite-01.jpg, distant-landscape-01.jpg, mountain-coverage-01.jpg, entertainment-center-01.jpg, horns-hooks-hoops-01.jpg, wave-wave-back-01.jpg.

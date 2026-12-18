@@ -1,0 +1,289 @@
+[
+  {
+    "slug": "stonewall",
+    "title": "Stonewall",
+    "category": "games",
+    "year": "2025-2026",
+    "status": "keep",
+    "featured": true,
+    "shortDescription": "A relaxing, low-stress hand-painted watercolor physics puzzle game inspired by the rolling hills and stacked stone walls of Ireland.",
+    "description": "Build your farm one stone at a time in Stonewall, a relaxing, low-stress physics puzzle. Enjoy this cozy hand painted watercolor farming game. Inspired by the rolling hills of Ireland, where centuries of hand stacked stone walls cross sheep speckled pastures. Stack stones to expand your farm and discover rare, colorful sheep. Give your sheep fun names and watch them graze.",
+    "links": {
+      "playWeb": "https://mickeywilliamson.github.io/Stonewall/",
+      "androidApk": "https://github.com/MickeyWilliamson/Stonewall/releases/tag/APK",
+      "repo": "https://github.com/MickeyWilliamson/Stonewall"
+    },
+    "tools": ["TODO"],
+    "inspirations": "Rolling hills of Ireland, hand-stacked stone walls, watercolor painting — TODO: add more",
+    "problemSolved": "TODO",
+    "coverImage": "TODO: assets/projects/stonewall/cover.jpg",
+    "galleryImages": ["TODO"]
+  },
+  {
+    "slug": "primal-color",
+    "title": "Primal Color",
+    "category": "games",
+    "year": "2026",
+    "status": "keep",
+    "featured": true,
+    "shortDescription": "TODO: Add one-sentence hook for Primal Color.",
+    "description": "TODO: Add full description for Primal Color (no description was on the old Google Site).",
+    "links": {
+      "playWeb": "https://mickeywilliamson.github.io/PrimalColor/",
+      "repo": "https://github.com/MickeyWilliamson/PrimalColor"
+    },
+    "tools": ["TODO"],
+    "inspirations": "TODO",
+    "problemSolved": "TODO",
+    "coverImage": "TODO: assets/projects/primal-color/cover.jpg",
+    "galleryImages": ["TODO"]
+  },
+  {
+    "slug": "dont-be-a-stranger",
+    "title": "Don't Be A Stranger",
+    "category": "games",
+    "year": "2023",
+    "status": "keep",
+    "featured": false,
+    "shortDescription": "A nostalgic self-reflection exercise disguised as a Gameboy-style elevator simulation, built for The 20 Second Game Jam.",
+    "description": "My first game jam submission for The 20 Second Game Jam (2023). Get to know yourself a little better in a nostalgic elevator simulation.",
+    "links": {
+      "itch": "https://mickeywilliamson.itch.io/",
+      "jam": "https://itch.io/jam/20-second-game-jam-2023"
+    },
+    "tools": ["TODO"],
+    "inspirations": "TODO",
+    "problemSolved": "TODO",
+    "coverImage": "TODO: assets/projects/dont-be-a-stranger/cover.png",
+    "galleryImages": ["TODO"]
+  },
+  {
+    "slug": "guitar-chord-explorer",
+    "title": "Guitar Chord Explorer",
+    "category": "apps",
+    "year": "TODO",
+    "status": "keep",
+    "featured": false,
+    "shortDescription": "Interactive fretboard and music theory analyzer with strum/pick playback, chord detection, and progression builder.",
+    "description": "An interactive fretboard and music theory web app featuring Strum and Pick playback, live chord detection, active notes breakdown, theory insights, and a progression builder.",
+    "links": {
+      "oldPage": "https://www.mickeywilliamson3d.com/guitar-chord-explorer"
+    },
+    "tools": ["TODO"],
+    "inspirations": "TODO",
+    "problemSolved": "TODO",
+    "coverImage": "TODO: assets/projects/guitar-chord-explorer/cover.png",
+    "galleryImages": ["TODO"]
+  },
+  {
+    "slug": "line-flow",
+    "title": "Line Flow",
+    "category": "sketches",
+    "year": "TODO",
+    "status": "keep",
+    "featured": false,
+    "shortDescription": "Interactive generative canvas sketch.",
+    "description": "TODO: Add brief description of the Line Flow interactive canvas sketch.",
+    "links": {
+      "live": "https://mickeywilliamson.github.io/LineFlow/"
+    },
+    "tools": ["TODO"],
+    "inspirations": "TODO",
+    "problemSolved": "TODO",
+    "coverImage": "TODO: sketches/line-flow/",
+    "galleryImages": ["TODO"]
+  },
+  {
+    "slug": "anthozoa",
+    "title": "Anthozoa",
+    "category": "sketches",
+    "year": "TODO",
+    "status": "keep",
+    "featured": false,
+    "shortDescription": "Interactive generative canvas sketch.",
+    "description": "TODO: Add brief description of the Anthozoa interactive canvas sketch.",
+    "links": {
+      "live": "https://mickeywilliamson.github.io/Anthozoa/"
+    },
+    "tools": ["TODO"],
+    "inspirations": "TODO",
+    "problemSolved": "TODO",
+    "coverImage": "TODO: sketches/anthozoa/",
+    "galleryImages": ["TODO"]
+  },
+  {
+    "slug": "orbital-shapes",
+    "title": "Orbital Shapes",
+    "category": "sketches",
+    "year": "TODO",
+    "status": "keep",
+    "featured": false,
+    "shortDescription": "Interactive generative canvas sketch.",
+    "description": "TODO: Add brief description of the Orbital Shapes interactive canvas sketch.",
+    "links": {
+      "live": "https://mickeywilliamson.github.io/OrbitalShapes/"
+    },
+    "tools": ["TODO"],
+    "inspirations": "TODO",
+    "problemSolved": "TODO",
+    "coverImage": "TODO: sketches/orbital-shapes/",
+    "galleryImages": ["TODO"]
+  },
+  {
+    "slug": "tread-calculator",
+    "title": "3 Drum Tread Calculator",
+    "category": "robotics",
+    "year": "TODO",
+    "status": "keep",
+    "featured": false,
+    "shortDescription": "Parametric geometry calculator for 3-drum robotics treads (PCD, drum diameter, and tooth pocket count).",
+    "description": "A mechanical design calculator for robotics treads. Reference parameters from original page: PCD = 38.8mm, Drum Diameter = 34mm, Tooth Pocket Count = 10.",
+    "links": {
+      "oldPage": "https://www.mickeywilliamson3d.com/tread-calculator"
+    },
+    "tools": ["TODO"],
+    "inspirations": "TODO",
+    "problemSolved": "TODO",
+    "coverImage": "TODO: assets/projects/tread-calculator/cover.jpg",
+    "galleryImages": ["TODO"]
+  },
+  {
+    "slug": "textured-tales",
+    "title": "Textured Tales (BFA Thesis Exhibition)",
+    "category": "sculpture",
+    "year": "2021",
+    "status": "keep",
+    "featured": true,
+    "shortDescription": "BFA senior thesis exhibition at WMU combining wood-fired and gas-fired ceramics with steel architecture.",
+    "description": "Textured Tales was my senior thesis show at Western Michigan University for my BFA (November 15-19, 2021). An abstract examination of the history of man and materials through sculptures made of ceramic, clay, and stone with steel foundations. Includes: Impending Improvement, Education Foundation (2023 West Michigan Area Show Honorable Mention), Fossilized Rock Wall, Stalagmite Bite, Distant Landscape, Mountain Coverage, Entertainment Center, Horns Hooks and Hoops, and Wave wave back.",
+    "links": {
+      "artistStatement": "https://docs.google.com/document/d/1t4aSlaHP26stmeDkfxSlZ3apTRhYlO2vbuNbZq-V47A/preview",
+      "videoInstallTimelapse": "https://www.youtube.com/watch?v=1527jXAQTM0",
+      "videoExhibition": "https://www.youtube.com/watch?v=9TgElBn9df8"
+    },
+    "tools": ["Wood-fired & gas-fired ceramics", "Welded steel", "Stone", "TODO"],
+    "inspirations": "Natural rock walls, ancient & modern megastructures, climbing, geological timelines",
+    "problemSolved": "TODO",
+    "coverImage": "TODO: assets/projects/textured-tales/cover.jpg",
+    "galleryImages": ["TODO"]
+  },
+  {
+    "slug": "apex-dusk-dawn",
+    "title": "Apex, Dusk, & Dawn",
+    "category": "sculpture",
+    "year": "2022-2023",
+    "status": "keep",
+    "featured": true,
+    "shortDescription": "Steel and acrylic-painted ceramic sculptures created during the 9-month residency at the Kirk Newman Art School.",
+    "description": "A trio of steel and ceramic sculptures — Apex (steel & acrylic painted ceramic), Dusk (steel), and Dawn (steel) — created during my residency at the Kirk Newman Art School.",
+    "links": {},
+    "tools": ["Steel", "Acrylic painted ceramic", "TODO"],
+    "inspirations": "TODO",
+    "problemSolved": "TODO",
+    "coverImage": "TODO: assets/projects/apex-dusk-dawn/cover.jpg",
+    "galleryImages": ["TODO"]
+  },
+  {
+    "slug": "tree-installations",
+    "title": "Tree Installations (Suspended Education & Nesting Clay)",
+    "category": "sculpture",
+    "year": "2019",
+    "status": "keep",
+    "featured": true,
+    "shortDescription": "Site-specific sycamore tree installations, long-exposure light climbing photography, and endurance clay performance.",
+    "description": "Suspended Education (desk chair & rope, working title Desk in a Sycamore) was installed a year before Covid-19 and gained new meaning through remote schooling. Followed by Suspended Education with Lights (long-exposure flashlight climb) and Nesting Clay (carrying a large piece of clay to the top of the sycamore tree as an endurance performance).",
+    "links": {
+      "videoNestingClay": "https://www.youtube.com/watch?v=tKXR7P3DiOc"
+    },
+    "tools": ["Desk chair", "Rope", "Clay", "Long-exposure photography", "TODO"],
+    "inspirations": "Tree climbing, site-specific installation, endurance performance",
+    "problemSolved": "TODO",
+    "coverImage": "TODO: assets/projects/tree-installations/cover.jpg",
+    "galleryImages": ["TODO"]
+  },
+  {
+    "slug": "pendulum-claw",
+    "title": "Pendulum Claw",
+    "category": "sculpture",
+    "year": "TODO",
+    "status": "keep",
+    "featured": false,
+    "shortDescription": "Suspended steel and ceramic pendulum sculpture.",
+    "description": "TODO: Add description for Pendulum Claw.",
+    "links": {},
+    "tools": ["Steel", "Ceramic", "TODO"],
+    "inspirations": "TODO",
+    "problemSolved": "TODO",
+    "coverImage": "TODO: assets/projects/pendulum-claw/cover.jpg",
+    "galleryImages": ["TODO"]
+  },
+  {
+    "slug": "artillery-allegiance",
+    "title": "Artillery Allegiance",
+    "category": "sculpture",
+    "year": "2019",
+    "status": "keep",
+    "featured": false,
+    "shortDescription": "Standalone welded steel sculpture.",
+    "description": "TODO: Add description for Artillery Allegiance (2019, Steel Sculpture).",
+    "links": {},
+    "tools": ["Steel", "TODO"],
+    "inspirations": "TODO",
+    "problemSolved": "TODO",
+    "coverImage": "TODO: assets/projects/artillery-allegiance/cover.jpg",
+    "galleryImages": ["TODO"]
+  },
+  {
+    "slug": "organic-spire",
+    "title": "Organic Spire",
+    "category": "sculpture",
+    "year": "2022",
+    "status": "keep",
+    "featured": false,
+    "shortDescription": "Carved wood sculpture.",
+    "description": "TODO: Add description for Organic Spire (2022, Wood Carving).",
+    "links": {},
+    "tools": ["Wood carving", "TODO"],
+    "inspirations": "TODO",
+    "problemSolved": "TODO",
+    "coverImage": "TODO: assets/projects/organic-spire/cover.jpg",
+    "galleryImages": ["TODO"]
+  },
+  {
+    "slug": "ceramics-selected",
+    "title": "Selected Ceramics",
+    "category": "ceramics",
+    "year": "2020-2023",
+    "status": "keep",
+    "featured": false,
+    "shortDescription": "Curated selection of wheel-thrown vessels, wood-fired forms, and sculptural ceramics.",
+    "description": "Curated highlight reel of ceramic vessels and hand-built forms made at Western Michigan University and during the Kirk Newman Art School residency.",
+    "links": {},
+    "tools": ["Wheel-thrown & hand-built clay", "Wood & gas kilns", "TODO"],
+    "inspirations": "TODO",
+    "problemSolved": "TODO",
+    "coverImage": "TODO: assets/projects/ceramics-selected/cover.jpg",
+    "galleryImages": ["TODO"]
+  },
+  {
+    "slug": "preparator-work",
+    "title": "Museum & Gallery Preparator Work",
+    "category": "art-handling",
+    "year": "2018-Present",
+    "status": "keep",
+    "featured": true,
+    "shortDescription": "50+ museum and gallery exhibition installations at the Kalamazoo Institute of Arts (KIA) and Richmond Center for Visual Arts (WMU).",
+    "description": "From 2018-2023 I worked at the Richmond Center for Visual Arts as a gallery preparator, assisting in over 50 exhibition installations. Currently continuing work as a preparator at the Kalamazoo Institute of Arts, installing major exhibitions including Future Now: Virtual Sneakers to Cutting-Edge Kicks, Taekyeom Lee: Designed Printed & Fired, Washi Transformed, Powerful Forces, and Clearly Indigenous.",
+    "links": {
+      "kia": "https://kiarts.org/explore-discover/exhibitions/",
+      "rcva": "https://wmich.edu/art/galleries",
+      "resumePdf": "https://drive.google.com/file/d/1yhD2Kw0vTPd_gZ_KHSRG_OgihUoUvfZq/preview",
+      "cvPdf": "https://drive.google.com/file/d/1gD0puj3cdZqy771tXc27151jO9nT6zPz/preview"
+    },
+    "tools": ["Art handling", "Mountmaking", "Exhibition lighting & installation", "TODO"],
+    "inspirations": "Precision gallery craft and intimate interaction with contemporary & historical artworks",
+    "problemSolved": "TODO",
+    "coverImage": "TODO: assets/projects/preparator-work/cover.jpg",
+    "galleryImages": ["TODO"]
+  }
+]

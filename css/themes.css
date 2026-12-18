@@ -1,0 +1,52 @@
+/* ==========================================================================
+   Starter Theme Presets — Mickey Williamson Portfolio
+   --------------------------------------------------------------------------
+   No lock-in! Swap the entire site's look (or give individual tabs/sections
+   their own mood) by setting `data-theme="..."` on <html>, <body>, or any
+   container element.
+
+   Example:
+     <body data-theme="earth-studio">   (Default: Olive Green & Burnt Orange)
+     <body data-theme="dark-workshop">  (Games / Robotics / Code mood)
+     <body data-theme="gallery-paper">  (Sculpture / Ceramics / Museum mood)
+   ========================================================================== */
+
+/* 1. Earth Studio (Default — Warm Olive Green & Burnt Orange)
+   Grounded, tactile, handmade-meets-digital. Evolves your existing warm sand
+   & olive identity with burnt orange energy for CTAs and highlights. */
+:root,
+[data-theme="earth-studio"] {
+  --bg: #f3ece4;          /* Warm unbleached clay / linen */
+  --surface: #fbf8f4;     /* Soft elevated card surface */
+  --text: #1f221b;        /* Deep charcoal-olive ink */
+  --text-muted: #5a5f52;  /* Muted moss-gray for captions & metadata */
+  --primary: #4c6121;     /* Deep olive green (signature brand color) */
+  --accent: #c85a2b;      /* Burnt orange / kiln terracotta */
+  --border: #dcd2c6;      /* Subtle warm divider */
+}
+
+/* 2. Dark Workshop (Moody — Games, Robotics & Creative Coding)
+   High-contrast dark studio surface that lets colorful game art, canvas
+   sketches, and CAD/robotics renders pop. */
+[data-theme="dark-workshop"] {
+  --bg: #171a15;          /* Deep olive-charcoal */
+  --surface: #22261f;     /* Elevated dark workbench card */
+  --text: #f0ebe3;        /* Warm off-white */
+  --text-muted: #a4ab9c;  /* Soft sage-gray */
+  --primary: #8da84e;     /* Brighter olive-sage for dark backgrounds */
+  --accent: #e06d3b;      /* Glowing burnt orange */
+  --border: #33392e;      /* Subtle dark olive border */
+}
+
+/* 3. Gallery Paper (Crisp & Quiet — Sculpture, Ceramics & Preparator Work)
+   Clean museum-wall neutrality that keeps focus on wood-fired textures,
+   steel forms, and exhibition photography. */
+[data-theme="gallery-paper"] {
+  --bg: #f7f5f1;          /* Soft museum gallery white */
+  --surface: #ffffff;     /* Pure card / plinth white */
+  --text: #181817;        /* Crisp exhibition-label black */
+  --text-muted: #66645e;  /* Warm stone gray */
+  --primary: #3b4d1b;     /* Deep forest olive */
+  --accent: #b85328;      /* Restrained rust / burnt sienna */
+  --border: #e4e0d8;      /* Hairline gallery rule */
+}
