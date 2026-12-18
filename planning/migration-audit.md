@@ -5,6 +5,19 @@
 
 ---
 
+## 0. Confirmed Positioning & Site Strategy
+
+- **Core Throughline:** **3D Art — Physical & Digital**, backed by continuous work as a museum/gallery preparator & art handler (RCVA → KIA, 2018–Present).
+- **Career Direction to Lead With:**
+  1. **Games & Creative Apps** (*Stonewall*, *Primal Color*, *Don't Be A Stranger*, *Guitar Chord Explorer*, interactive sketches).
+  2. **3D Modeling, 3D Printing & Robotics** — practical 3D-printed museum art mounts, SketchUp gallery/exhibition modeling, functional home/workshop prints, and robotics tooling (*3 Drum Tread Calculator*).
+  3. **Preparator & Art Handling** — museum installation craft, mountmaking, and SketchUp exhibition planning (connecting physical art handling with digital fabrication).
+  4. **Sculpture & Ceramics Foundation** — curated highlights led by *Textured Tales* (BFA Thesis) and *Apex / Dusk / Dawn*.
+- **Draft Updated Bio (for review):**
+  > Mickey Williamson is a multidisciplinary 3D artist, game developer, and museum preparator based in Kalamazoo, Michigan. Starting in physical sculpture and ceramics (*Textured Tales*, WMU BFA) and continuing through years of museum art handling at the Kalamazoo Institute of Arts, his work bridges physical craft and digital technology—building indie games, interactive web apps, robotics tools, SketchUp gallery designs, and custom 3D-printed mounts and functional prints.
+
+---
+
 ## 1. Current Site & GitHub Repo Summary
 
 ### Live Site (`https://www.mickeywilliamson3d.com`)
