@@ -1,1 +1,1 @@
-Drop Stonewall screenshots, watercolor art, gameplay GIFs, and cover image here (e.g., cover.jpg, gameplay-01.png, sheep-collection.png).
+Drop Stonewall screenshots, watercolor art, gameplay GIFs, and cover image here (e.g., cover.webp, gameplay-01.webp, sheep-collection.webp).

@@ -1,1 +1,1 @@
-Drop Pendulum Claw sculpture photos and detail shots here (e.g., cover.jpg, detail-01.jpg).
+Drop Pendulum Claw sculpture photos and detail shots here (e.g., cover.webp, detail-01.webp).

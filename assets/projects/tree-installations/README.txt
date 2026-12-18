@@ -1,1 +1,1 @@
-Drop Tree Installation photos here: cover.jpg, suspended-education-day.jpg, suspended-education-lights.jpg, nesting-clay-01.jpg.
+Drop Tree Installation photos here: cover.webp, suspended-education-day.webp, suspended-education-lights.webp, nesting-clay-01.webp.

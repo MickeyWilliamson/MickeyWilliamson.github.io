@@ -1,1 +1,1 @@
-Drop residency sculpture photos here: cover.jpg, apex-01.jpg, dusk-01.jpg, dawn-01.jpg (plus detail shots).
+Drop residency sculpture photos here: cover.webp, apex-01.webp, dusk-01.webp, dawn-01.webp (plus detail shots).

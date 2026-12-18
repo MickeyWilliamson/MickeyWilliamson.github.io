@@ -1,1 +1,1 @@
-Drop Guitar Chord Explorer UI screenshots and cover image here (e.g., cover.png, fretboard-view.png).
+Drop Guitar Chord Explorer UI screenshots and cover image here (e.g., cover.webp, fretboard-view.webp).

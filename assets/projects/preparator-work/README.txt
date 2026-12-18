@@ -1,1 +1,1 @@
-Drop gallery installation & art handling photos from KIA and RCVA here (e.g., cover.jpg, kia-future-now.jpg, kia-taekyeom-lee.jpg, kia-washi.jpg, rcva-install.jpg).
+Drop gallery installation & art handling photos from KIA and RCVA here (e.g., cover.webp, kia-future-now.webp, kia-taekyeom-lee.webp, kia-washi.webp, rcva-install.webp).

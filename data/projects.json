@@ -16,7 +16,7 @@
     "tools": ["TODO"],
     "inspirations": "Rolling hills of Ireland, hand-stacked stone walls, watercolor painting — TODO: add more",
     "problemSolved": "TODO",
-    "coverImage": "TODO: assets/projects/stonewall/cover.jpg",
+    "coverImage": "TODO: assets/projects/stonewall/cover.webp",
     "galleryImages": ["TODO"]
   },
   {
@@ -35,7 +35,7 @@
     "tools": ["TODO"],
     "inspirations": "TODO",
     "problemSolved": "TODO",
-    "coverImage": "TODO: assets/projects/primal-color/cover.jpg",
+    "coverImage": "TODO: assets/projects/primal-color/cover.webp",
     "galleryImages": ["TODO"]
   },
   {
@@ -54,7 +54,7 @@
     "tools": ["TODO"],
     "inspirations": "TODO",
     "problemSolved": "TODO",
-    "coverImage": "TODO: assets/projects/dont-be-a-stranger/cover.png",
+    "coverImage": "TODO: assets/projects/dont-be-a-stranger/cover.webp",
     "galleryImages": ["TODO"]
   },
   {
@@ -72,7 +72,7 @@
     "tools": ["TODO"],
     "inspirations": "TODO",
     "problemSolved": "TODO",
-    "coverImage": "TODO: assets/projects/guitar-chord-explorer/cover.png",
+    "coverImage": "TODO: assets/projects/guitar-chord-explorer/cover.webp",
     "galleryImages": ["TODO"]
   },
   {
@@ -142,7 +142,7 @@
     "tools": ["SketchUp", "3D Printing (FDM)", "CAD / 3D Modeling", "TODO"],
     "inspirations": "Bridging museum art handling precision with rapid digital fabrication",
     "problemSolved": "TODO: Describe how custom 3D-printed mounts safely support irregular artworks",
-    "coverImage": "TODO: assets/projects/3d-printed-art-mounts/cover.jpg",
+    "coverImage": "TODO: assets/projects/3d-printed-art-mounts/cover.webp",
     "galleryImages": ["TODO"]
   },
   {
@@ -158,7 +158,7 @@
     "tools": ["3D Modeling / CAD", "3D Printing", "TODO"],
     "inspirations": "Everyday practical engineering and tactile design",
     "problemSolved": "TODO",
-    "coverImage": "TODO: assets/projects/functional-3d-prints/cover.jpg",
+    "coverImage": "TODO: assets/projects/functional-3d-prints/cover.webp",
     "galleryImages": ["TODO"]
   },
   {
@@ -176,7 +176,7 @@
     "tools": ["TODO"],
     "inspirations": "TODO",
     "problemSolved": "TODO",
-    "coverImage": "TODO: assets/projects/tread-calculator/cover.jpg",
+    "coverImage": "TODO: assets/projects/tread-calculator/cover.webp",
     "galleryImages": ["TODO"]
   },
   {
@@ -196,7 +196,7 @@
     "tools": ["Wood-fired & gas-fired ceramics", "Welded steel", "Stone", "TODO"],
     "inspirations": "Natural rock walls, ancient & modern megastructures, climbing, geological timelines",
     "problemSolved": "TODO",
-    "coverImage": "TODO: assets/projects/textured-tales/cover.jpg",
+    "coverImage": "TODO: assets/projects/textured-tales/cover.webp",
     "galleryImages": ["TODO"]
   },
   {
@@ -212,7 +212,7 @@
     "tools": ["Steel", "Acrylic painted ceramic", "TODO"],
     "inspirations": "TODO",
     "problemSolved": "TODO",
-    "coverImage": "TODO: assets/projects/apex-dusk-dawn/cover.jpg",
+    "coverImage": "TODO: assets/projects/apex-dusk-dawn/cover.webp",
     "galleryImages": ["TODO"]
   },
   {
@@ -230,7 +230,7 @@
     "tools": ["Desk chair", "Rope", "Clay", "Long-exposure photography", "TODO"],
     "inspirations": "Tree climbing, site-specific installation, endurance performance",
     "problemSolved": "TODO",
-    "coverImage": "TODO: assets/projects/tree-installations/cover.jpg",
+    "coverImage": "TODO: assets/projects/tree-installations/cover.webp",
     "galleryImages": ["TODO"]
   },
   {
@@ -246,7 +246,7 @@
     "tools": ["Steel", "Ceramic", "TODO"],
     "inspirations": "TODO",
     "problemSolved": "TODO",
-    "coverImage": "TODO: assets/projects/pendulum-claw/cover.jpg",
+    "coverImage": "TODO: assets/projects/pendulum-claw/cover.webp",
     "galleryImages": ["TODO"]
   },
   {
@@ -262,7 +262,7 @@
     "tools": ["Steel", "TODO"],
     "inspirations": "TODO",
     "problemSolved": "TODO",
-    "coverImage": "TODO: assets/projects/artillery-allegiance/cover.jpg",
+    "coverImage": "TODO: assets/projects/artillery-allegiance/cover.webp",
     "galleryImages": ["TODO"]
   },
   {
@@ -278,7 +278,7 @@
     "tools": ["Wood carving", "TODO"],
     "inspirations": "TODO",
     "problemSolved": "TODO",
-    "coverImage": "TODO: assets/projects/organic-spire/cover.jpg",
+    "coverImage": "TODO: assets/projects/organic-spire/cover.webp",
     "galleryImages": ["TODO"]
   },
   {
@@ -294,7 +294,7 @@
     "tools": ["Wheel-thrown & hand-built clay", "Wood & gas kilns", "TODO"],
     "inspirations": "TODO",
     "problemSolved": "TODO",
-    "coverImage": "TODO: assets/projects/ceramics-selected/cover.jpg",
+    "coverImage": "TODO: assets/projects/ceramics-selected/cover.webp",
     "galleryImages": ["TODO"]
   },
   {
@@ -315,7 +315,7 @@
     "tools": ["Art handling", "Mountmaking", "Exhibition lighting & installation", "TODO"],
     "inspirations": "Precision gallery craft and intimate interaction with contemporary & historical artworks",
     "problemSolved": "TODO",
-    "coverImage": "TODO: assets/projects/preparator-work/cover.jpg",
+    "coverImage": "TODO: assets/projects/preparator-work/cover.webp",
     "galleryImages": ["TODO"]
   }
 ]
